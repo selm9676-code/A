@@ -1,0 +1,8 @@
+{
+  "name": "DoubleTapDelete",
+  "description": "Double-tap one of your own messages to instantly delete it — no long-press, no confirmation dialog.",
+  "authors": [
+    { "name": "you", "id": "0" }
+  ],
+  "main": "index.js"
+}
